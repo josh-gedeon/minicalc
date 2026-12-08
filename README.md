@@ -1,8 +1,11 @@
 # MiniCalc
 
-A lightweight command-line calculator written in C, featuring
-an interactive REPL, mathematical algorithms, robust input
-validation, and automated regression testing.
+[![Build and Test](https://github.com/josh-gedeon/minicalc/actions/workflows/ci.yml/badge.svg)](https://github.com/josh-gedeon/minicalc/actions/workflows/ci.yml)
+![Language](https://img.shields.io/badge/C-C11-A8B9CC?logo=c)
+![Tests](https://img.shields.io/badge/Regression%20Tests-25-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS-blue)
+
+A lightweight command-line calculator built in C11, featuring an interactive REPL, mathematical algorithms, string processing, defensive input validation, and automated regression testing.
 
 ## Features
 
