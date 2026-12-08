@@ -1,0 +1,13 @@
+# Compiled files
+*.o
+/minicalc
+
+# macOS files
+.DS_Store
+
+# Editor files
+.vscode/
+*.swp
+
+# Debug files
+*.dSYM/
